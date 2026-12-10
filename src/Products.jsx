@@ -9,6 +9,10 @@ const Products = () => {
         const fetchData = async () => {
             const response = await fetch("https://dummyjson.com/products")
             const data = await response.json()
+            setTimeout(()=> {
+              setProducts(data.products)
+              
+            })
             setProducts(data.products)
         }
         fetchData()
@@ -16,7 +20,18 @@ const Products = () => {
 
     console.log(products);
   return (
-    <div>Products</div>
+    <div>
+      {
+        products.map((product)=>{
+          return <>
+          <img src={product.thumbnail} alt="" />
+          <h2>{product.title}</h2>
+          <i>{product.price}</i>
+          </>
+        })
+      }
+    </div>
+
   )
 }
 
