@@ -4,6 +4,7 @@ import { useEffect } from 'react'
 
 const Products = () => {
     const [products,setProducts] =useState([])
+    const [loading, setLoading] = useState(false);
 
     useEffect(()=> {
         const fetchData = async () => {
@@ -11,15 +12,18 @@ const Products = () => {
             const data = await response.json()
             setTimeout(()=> {
               setProducts(data.products)
+              setLoading(false)
               
-            })
-            setProducts(data.products)
+            },3000)
         }
         fetchData()
     },[])
 
     console.log(products);
-  return (
+if(loading)
+   return (<h1>Loading...</h1>)
+ 
+    return (
     <div>
       {
         products.map((product)=>{
