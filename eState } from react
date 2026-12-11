@@ -1,0 +1,17 @@
+[33mcommit ce11ba7311f005ebc8a450abef04be26a6ec401d[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m)[m
+Author: priyanshu <priyanshukp8102630585@gmail.com>
+Date:   Thu Dec 10 16:57:35 2026 +0530
+
+    loading state
+
+[33mcommit 5cb16699e37abcd75d149380c07ea4c860251971[m
+Author: priyanshu <priyanshukp8102630585@gmail.com>
+Date:   Thu Dec 10 16:48:42 2026 +0530
+
+    displaying products
+
+[33mcommit 05cd241879e15722871336d4315e6059dce694fd[m
+Author: priyanshu <priyanshukp8102630585@gmail.com>
+Date:   Thu Dec 10 16:30:25 2026 +0530
+
+    use effect in fetch
